@@ -1,0 +1,2 @@
+# This file tracks blocked websites
+# Managed by Advanced Website Blocker v2.0
